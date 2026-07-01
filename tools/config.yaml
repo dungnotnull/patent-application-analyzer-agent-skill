@@ -1,0 +1,27 @@
+# config.yaml — knowledge_updater.py configuration (Skill #131)
+# Editable. All keys optional; missing keys fall back to built-in defaults.
+
+brain_path: ../SECOND-KNOWLEDGE-BRAIN.md
+
+web_sources:
+  - https://www.uspto.gov
+  - https://www.epo.org
+  - https://www.wipo.int
+  - https://patents.google.com
+
+arxiv_categories: []  # domain relies on standards bodies, not preprints
+
+search_queries:
+  - patent eligibility 101 Alice update
+  - inventive step problem solution approach EPO
+  - claim construction written description case law
+  - AI invention patentability guidance
+
+# Optional explicit keyword list. If empty, keywords are derived from search_queries.
+relevance_keywords: []
+
+# Minimum composite relevance to keep an entry (0..1).
+min_relevance: 0.05
+
+# Hard cap on entries appended per run.
+max_entries_per_run: 50

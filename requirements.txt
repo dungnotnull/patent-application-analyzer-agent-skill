@@ -1,0 +1,6 @@
+# Runtime (all optional; the tool degrades gracefully without them)
+crawl4ai>=0.3.0       # live web crawl backend (optional; degraded mode if absent)
+pyyaml>=6.0           # read tools/config.yaml (optional; built-in defaults if absent)
+
+# Test/dev
+pytest>=7.4
